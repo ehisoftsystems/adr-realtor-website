@@ -1,0 +1,40 @@
+{
+  "reference": "RE003",
+  "title": "Orion Limestone Commercial Office Floor",
+  "category": "Commercial Properties",
+  "transactionType": "For Lease",
+  "country": "United Kingdom",
+  "state": "Greater Manchester",
+  "city": "Manchester",
+  "location": "Spinningfields Business District, Manchester",
+  "price": 78000,
+  "currency": "GBP",
+  "pricePeriod": "/ annum",
+  "shortDescription": "Grade-A open-plan commercial office suite within a limestone and glass plaza, offering flexible partitioning and underground parking.",
+  "description": "Located in a prominent corner plaza with strong pedestrian visibility and transit connectivity, this third-floor commercial office suite is suited to advisory practices, corporate headquarters, or studio teams. The space features floor-to-ceiling solar-controlled glazing, raised access flooring, private meeting rooms, and dedicated reception concierge support.",
+  "bedrooms": 0,
+  "bathrooms": 4,
+  "toilets": 4,
+  "landSize": "",
+  "buildingSize": "460 sqm",
+  "facilities": [
+    "Underground Parking Allocation",
+    "Backup Power Generation",
+    "High-Speed Dual Fibre",
+    "Manned Lobby Reception",
+    "Dual Passenger Lifts"
+  ],
+  "features": [
+    "Flexible open-plan floorplate",
+    "Acoustic glazed boardroom",
+    "Energy-efficient HVAC climate control",
+    "Flexible 3 to 10 year lease terms"
+  ],
+  "mainImage": "/src/assets/images/property_commercial_plaza_1796823450531.jpg",
+  "galleryImages": [
+    "/src/assets/images/property_commercial_plaza_1796823450531.jpg"
+  ],
+  "status": "Available",
+  "featured": true,
+  "dateListed": "2026-11-25"
+}

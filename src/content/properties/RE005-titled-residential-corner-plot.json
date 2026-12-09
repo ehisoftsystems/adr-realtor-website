@@ -1,0 +1,37 @@
+{
+  "reference": "RE005",
+  "title": "Titled Corner Residential Development Plot",
+  "category": "Land",
+  "transactionType": "For Sale",
+  "country": "United Kingdom",
+  "state": "Oxfordshire",
+  "city": "Oxford",
+  "location": "North Oxford Garden Corridor, Oxford",
+  "price": 420000,
+  "currency": "GBP",
+  "pricePeriod": "",
+  "shortDescription": "Level, dry corner parcel with paved road frontage, boundary beacons verified, and immediate access to municipal water and power lines.",
+  "description": "An evenly proportioned corner residential land parcel situated within an established low-density neighbourhood. The plot features dual road frontage ideal for a detached residence or two-unit residential scheme (subject to planning approval), complete with verified boundary survey beacons and clear title documentation ready for inspection.",
+  "bedrooms": 0,
+  "bathrooms": 0,
+  "toilets": 0,
+  "landSize": "950 sqm",
+  "buildingSize": "",
+  "facilities": [
+    "Paved Road Access",
+    "Mains Water Connection Nearby",
+    "Electricity Grid Adjacent",
+    "Stormwater Drainage Channel"
+  ],
+  "features": [
+    "Corner plot with dual frontage",
+    "Level topography ready for build",
+    "Verified survey plan available",
+    "Clear freehold title documentation"
+  ],
+  "mainImage": "",
+  "galleryImages": [],
+  "status": "Reserved",
+  "featured": false,
+  "dateListed": "2026-12-01"
+}

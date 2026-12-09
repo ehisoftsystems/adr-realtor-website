@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meridian Crest Realty – Curated Properties & Advisory</title>
+    <meta
+      name="description"
+      content="Explore verified houses for sale, apartments for rent, commercial spaces, land, and short-let residences with direct WhatsApp inspection booking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Meridian Crest Realty" />
+    <meta property="og:title" content="Meridian Crest Realty – Curated Properties & Advisory" />
+    <meta
+      property="og:description"
+      content="Explore verified houses for sale, apartments for rent, commercial spaces, land, and short-let residences with direct WhatsApp inspection booking."
+    />
+    <meta property="og:image" content="/src/assets/images/hero_luxury_residence_1796823449046.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Meridian Crest Realty – Curated Properties & Advisory" />
+    <meta
+      name="twitter:description"
+      content="Explore verified houses for sale, apartments for rent, commercial spaces, land, and short-let residences with direct WhatsApp inspection booking."
+    />
+    <meta name="twitter:image" content="/src/assets/images/hero_luxury_residence_1796823449046.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Meridian Crest Realty",
+        "description": "Independent real estate advisory showcasing residential sales, rentals, leasing, land, commercial properties, and short-let residences.",
+        "image": "/src/assets/images/hero_luxury_residence_1796823449046.jpg",
+        "priceRange": "$$$"
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAF8F4] text-[#1F2937] antialiased selection:bg-[#0B1D3A] selection:text-[#FAF8F4]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if (
+        window.location.hash &&
+        (window.location.hash.includes('invite_token=') ||
+          window.location.hash.includes('recovery_token=') ||
+          window.location.hash.includes('confirmation_token='))
+      ) {
+        window.location.replace('/admin/' + window.location.hash);
+      }
+    </script>
+  </body>
+</html>

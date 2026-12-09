@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Crest Realty",
+  "description": "Curated residential, commercial, land, and short-let properties with direct WhatsApp consultation and simple portfolio management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,41 @@
+{
+  "reference": "RE002",
+  "title": "Sunlit Skyline Two-Bedroom Apartment",
+  "category": "Apartments for Rent",
+  "transactionType": "For Rent",
+  "country": "United Kingdom",
+  "state": "Greater London",
+  "city": "London",
+  "location": "South Bank Embankment, London",
+  "price": 3400,
+  "currency": "GBP",
+  "pricePeriod": "/ month",
+  "shortDescription": "Double-height corner apartment with panoramic skyline glazing, pale oak flooring, concierge access, and bespoke modern interiors.",
+  "description": "Positioned on an elevated corner overlooking the riverfront skyline, this two-bedroom apartment offers abundant natural daylight through double-height architectural glazing. The open-plan living and dining lounge pairs wide-plank oak flooring with warm brass lighting and a fully integrated kitchen, complemented by two quiet double bedrooms and a dedicated utility room.",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "toilets": 2,
+  "landSize": "",
+  "buildingSize": "118 sqm",
+  "facilities": [
+    "24-Hour Concierge",
+    "Lift Access",
+    "Central Air Conditioning",
+    "Residents' Lounge",
+    "Secure Cycle Storage"
+  ],
+  "features": [
+    "Double-height corner windows",
+    "Wide-plank European oak flooring",
+    "Integrated kitchen appliances",
+    "Direct riverfront promenade access"
+  ],
+  "mainImage": "/src/assets/images/property_penthouse_apartment_1796823449701.jpg",
+  "galleryImages": [
+    "/src/assets/images/property_penthouse_apartment_1796823449701.jpg",
+    "/src/assets/images/property_shortlet_suite_1796823454622.jpg"
+  ],
+  "status": "Available",
+  "featured": true,
+  "dateListed": "2026-11-22"
+}

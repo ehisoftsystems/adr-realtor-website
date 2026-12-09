@@ -1,0 +1,41 @@
+{
+  "reference": "RE006",
+  "title": "Poolside Architectural Villa for Long-Term Rent",
+  "category": "Houses for Rent",
+  "transactionType": "For Rent",
+  "country": "United Kingdom",
+  "state": "Surrey",
+  "city": "Cobham",
+  "location": "Fairmile Lane Estate, Cobham",
+  "price": 6200,
+  "currency": "GBP",
+  "pricePeriod": "/ month",
+  "shortDescription": "Five-bedroom architectural villa available for annual corporate or family tenancy with private pool, landscaped terrace, and guest wing.",
+  "description": "Offering privacy and effortless indoor-outdoor flow, this five-bedroom architectural home is available for unfurnished or part-furnished annual rental. Expansive sliding glass doors connect the formal lounge and kitchen to a travertine pool deck and private garden, with five en-suite bedrooms and dedicated staff or guest quarters.",
+  "bedrooms": 5,
+  "bathrooms": 5,
+  "toilets": 6,
+  "landSize": "1,100 sqm",
+  "buildingSize": "440 sqm",
+  "facilities": [
+    "Heated Swimming Pool",
+    "Gated Private Compound",
+    "Staff / Guest Annex",
+    "Three-Car Covered Parking",
+    "Automated Garden Irrigation"
+  ],
+  "features": [
+    "Travertine pool terrace and outdoor lounge",
+    "Floor-to-ceiling architectural glazing",
+    "Dual chef and preparation kitchens",
+    "Available for 12 to 36 month tenancy"
+  ],
+  "mainImage": "/src/assets/images/hero_luxury_residence_1796823449046.jpg",
+  "galleryImages": [
+    "/src/assets/images/hero_luxury_residence_1796823449046.jpg",
+    "/src/assets/images/property_modern_villa_1796823448700.jpg"
+  ],
+  "status": "Available",
+  "featured": true,
+  "dateListed": "2026-12-04"
+}

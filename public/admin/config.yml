@@ -1,0 +1,321 @@
+# Decap CMS Configuration for GitHub + Netlify Git Gateway
+# Documentation: https://decapcms.org/docs/configuration-options/
+
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "chore(cms): create {{collection}} {{slug}}"
+    update: "chore(cms): update {{collection}} {{slug}}"
+    delete: "chore(cms): delete {{collection}} {{slug}}"
+    uploadMedia: "chore(cms): upload media {{path}}"
+    deleteMedia: "chore(cms): delete media {{path}}"
+
+# Enable local Decap server when running `npx decap-server` locally
+local_backend: true
+
+# Uploaded images are saved to public/uploads and served from /uploads
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+# Restrict public search indexing on admin portal; enable editorial workflow if desired
+publish_mode: simple
+
+collections:
+  # ---------------------------------------------------------------------------
+  # 1. PROPERTY LISTINGS COLLECTION
+  # ---------------------------------------------------------------------------
+  - name: "properties"
+    label: "Properties"
+    label_singular: "Property"
+    description: "Add, edit, publish, or archive property listings. Only Available and Reserved properties appear publicly; Sold, Rented, Leased, and Unavailable listings remain safely archived."
+    folder: "src/content/properties"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{reference}}-{{slug}}"
+    summary: "{{reference}} · {{title}} ({{status}})"
+    sortable_fields: ["dateListed", "price", "reference", "status"]
+    view_filters:
+      - label: "Available"
+        field: "status"
+        pattern: "Available"
+      - label: "Reserved"
+        field: "status"
+        pattern: "Reserved"
+      - label: "Archived (Sold / Rented / Leased)"
+        field: "status"
+        pattern: "^(Sold|Rented|Leased|Unavailable)$"
+    fields:
+      - label: "Property Reference Number"
+        name: "reference"
+        widget: "string"
+        hint: "Unique code such as RE001, RE002. Used in WhatsApp enquiries and shareable links."
+        pattern: ["^[A-Za-z0-9-]+$", "Use letters, numbers, and hyphens only (no spaces)."]
+
+      - label: "Property Title"
+        name: "title"
+        widget: "string"
+        hint: "Clear descriptive headline (e.g. Contemporary Four-Bedroom Detached Residence)."
+
+      - label: "Availability Status"
+        name: "status"
+        widget: "select"
+        default: "Available"
+        options:
+          - "Available"
+          - "Reserved"
+          - "Sold"
+          - "Rented"
+          - "Leased"
+          - "Unavailable"
+        hint: "Only Available and Reserved properties show on the public website. Choose Sold, Rented, Leased, or Unavailable to archive a listing without deleting it."
+
+      - label: "Property Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "Houses for Sale"
+          - "Houses for Rent"
+          - "Apartments for Rent"
+          - "Land"
+          - "Commercial Properties"
+          - "Short-let"
+          - "Other Assets"
+
+      - label: "Transaction Type"
+        name: "transactionType"
+        widget: "select"
+        options:
+          - "For Sale"
+          - "For Rent"
+          - "For Lease"
+          - "Short-let"
+
+      - label: "Country"
+        name: "country"
+        widget: "string"
+
+      - label: "State / County / Region"
+        name: "state"
+        widget: "string"
+
+      - label: "City / Town"
+        name: "city"
+        widget: "string"
+
+      - label: "Specific Location / Neighbourhood"
+        name: "location"
+        widget: "string"
+        hint: "Publicly shown neighbourhood or street location (e.g. Merrow Downs Crescent, Guildford)."
+
+      - label: "Price"
+        name: "price"
+        widget: "number"
+        value_type: "float"
+        min: 0
+
+      - label: "Currency"
+        name: "currency"
+        widget: "select"
+        default: "GBP"
+        options:
+          - "GBP"
+          - "USD"
+          - "EUR"
+          - "NGN"
+          - "CAD"
+          - "AUD"
+          - "AED"
+          - "ZAR"
+          - "KES"
+          - "GHS"
+
+      - label: "Price Period (Optional)"
+        name: "pricePeriod"
+        widget: "string"
+        required: false
+        hint: "Leave blank for outright sales. For rentals/leases/short-lets use e.g. / month, / annum, or / night."
+
+      - label: "Short Summary (Card Description)"
+        name: "shortDescription"
+        widget: "text"
+        hint: "1–2 concise sentences shown on property cards."
+
+      - label: "Full Property Description"
+        name: "description"
+        widget: "text"
+        hint: "Detailed overview shown when a visitor clicks View Details."
+
+      - label: "Bedrooms (Optional)"
+        name: "bedrooms"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        required: false
+        hint: "Leave 0 or blank for land or commercial offices."
+
+      - label: "Bathrooms (Optional)"
+        name: "bathrooms"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        required: false
+
+      - label: "Toilets (Optional)"
+        name: "toilets"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        required: false
+
+      - label: "Land Size (Optional)"
+        name: "landSize"
+        widget: "string"
+        required: false
+        hint: "Example: 620 sqm or 2 Acres."
+
+      - label: "Building Size (Optional)"
+        name: "buildingSize"
+        widget: "string"
+        required: false
+        hint: "Example: 310 sqm."
+
+      - label: "Facilities (Optional)"
+        name: "facilities"
+        widget: "list"
+        required: false
+        allow_add: true
+        field: { label: "Facility", name: "facility", widget: "string" }
+
+      - label: "Special Features (Optional)"
+        name: "features"
+        widget: "list"
+        required: false
+        allow_add: true
+        field: { label: "Feature", name: "feature", widget: "string" }
+
+      - label: "Main Photograph"
+        name: "mainImage"
+        widget: "image"
+        required: false
+        hint: "Recommended: landscape JPG or WebP under 2 MB. Optional for Land listings."
+
+      - label: "Additional Photographs (Gallery)"
+        name: "galleryImages"
+        widget: "list"
+        required: false
+        allow_add: true
+        field: { label: "Photograph", name: "image", widget: "image" }
+
+      - label: "Featured Listing"
+        name: "featured"
+        widget: "boolean"
+        default: false
+        required: false
+
+      - label: "Date Listed"
+        name: "dateListed"
+        widget: "datetime"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        format: "YYYY-MM-DD"
+
+  # ---------------------------------------------------------------------------
+  # 2. WEBSITE CONTENT & SETTINGS COLLECTION
+  # ---------------------------------------------------------------------------
+  - name: "settings"
+    label: "Website Settings & Content"
+    description: "Manage business identity, contact numbers, realtor bio, services, and SEO details without editing code."
+    files:
+      - label: "General Website Settings"
+        name: "site"
+        file: "src/content/settings/site.json"
+        fields:
+          - label: "Business Name"
+            name: "businessName"
+            widget: "string"
+          - label: "Realtor Name"
+            name: "realtorName"
+            widget: "string"
+          - label: "Business Logo (Optional)"
+            name: "logo"
+            widget: "image"
+            required: false
+          - label: "Realtor Photograph"
+            name: "realtorPhoto"
+            widget: "image"
+          - label: "Tagline"
+            name: "tagline"
+            widget: "string"
+          - label: "Hero Headline"
+            name: "heroHeadline"
+            widget: "string"
+          - label: "Hero Introduction"
+            name: "heroIntroduction"
+            widget: "text"
+          - label: "Hero Banner Photograph"
+            name: "heroImage"
+            widget: "image"
+          - label: "About Section Heading"
+            name: "aboutHeading"
+            widget: "string"
+          - label: "About Business Introduction"
+            name: "aboutIntroduction"
+            widget: "text"
+          - label: "Realtor Biography"
+            name: "biography"
+            widget: "text"
+          - label: "Areas of Operation"
+            name: "areasOfOperation"
+            widget: "list"
+            field: { label: "Area", name: "area", widget: "string" }
+          - label: "Professional Values"
+            name: "professionalValues"
+            widget: "list"
+            field: { label: "Value", name: "value", widget: "string" }
+          - label: "Telephone Number"
+            name: "telephone"
+            widget: "string"
+            hint: "Use international format, e.g. +44 20 7946 0821"
+          - label: "WhatsApp Number"
+            name: "whatsappNumber"
+            widget: "string"
+            hint: "International format with country code, e.g. +442079460821"
+          - label: "Email Address"
+            name: "email"
+            widget: "string"
+          - label: "Office Address (Optional)"
+            name: "officeAddress"
+            widget: "string"
+            required: false
+          - label: "Social Media Links"
+            name: "socialLinks"
+            widget: "object"
+            fields:
+              - { label: "Instagram URL", name: "instagram", widget: "string", required: false }
+              - { label: "Facebook URL", name: "facebook", widget: "string", required: false }
+              - { label: "TikTok URL", name: "tiktok", widget: "string", required: false }
+              - { label: "LinkedIn URL", name: "linkedin", widget: "string", required: false }
+              - { label: "X (Twitter) URL", name: "twitter", widget: "string", required: false }
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - { label: "Service Title", name: "title", widget: "string" }
+              - { label: "Service Description", name: "description", widget: "text" }
+          - label: "Why Choose Us Points"
+            name: "whyChooseUs"
+            widget: "list"
+            fields:
+              - { label: "Point Title", name: "title", widget: "string" }
+              - { label: "Point Description", name: "description", widget: "text" }
+          - label: "Footer Property Availability Disclaimer"
+            name: "availabilityDisclaimer"
+            widget: "text"
+          - label: "SEO Page Title"
+            name: "seoTitle"
+            widget: "string"
+          - label: "SEO Meta Description"
+            name: "seoDescription"
+            widget: "text"

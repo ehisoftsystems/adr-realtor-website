@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Property Management Portal | Meridian Crest Realty</title>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <!-- Decap CMS mounts inside body -->
+    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+    <script>
+      // Enforce safe image file types and 5 MB max upload limit in the CMS media picker
+      (function () {
+        var MAX_IMAGE_BYTES = 5 * 1024 * 1024;
+        var ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+
+        document.addEventListener(
+          'change',
+          function (event) {
+            var target = event.target;
+            if (!target || target.tagName !== 'INPUT' || target.type !== 'file') {
+              return;
+            }
+            var files = target.files;
+            if (!files || !files.length) return;
+
+            for (var i = 0; i < files.length; i++) {
+              var file = files[i];
+              if (ALLOWED_TYPES.indexOf(file.type) === -1) {
+                alert(
+                  'Unsupported image format (' +
+                    file.name +
+                    '). Please upload JPG, PNG, or WebP images only.'
+                );
+                event.stopImmediatePropagation();
+                target.value = '';
+                return;
+              }
+              if (file.size > MAX_IMAGE_BYTES) {
+                alert(
+                  'Image "' +
+                    file.name +
+                    '" exceeds the 5 MB upload limit. Please compress or resize the photo before uploading.'
+                );
+                event.stopImmediatePropagation();
+                target.value = '';
+                return;
+              }
+            }
+          },
+          true
+        );
+
+        if (window.CMS) {
+          window.CMS.registerEventListener({
+            name: 'preSave',
+            handler: function (args) {
+              var entry = args.entry;
+              var collection = entry.get('collection');
+              var data = entry.get('data');
+
+              if (collection === 'properties') {
+                var price = data.get('price');
+                if (typeof price === 'number' && price < 0) {
+                  throw new Error('Price cannot be negative.');
+                }
+              }
+
+              if (collection === 'settings') {
+                var wa = data.get('whatsappNumber');
+                if (wa && !/^\+?[0-9\s-]{8,20}$/.test(String(wa))) {
+                  throw new Error(
+                    'Please enter a valid international WhatsApp number (e.g. +442079460821).'
+                  );
+                }
+              }
+            },
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

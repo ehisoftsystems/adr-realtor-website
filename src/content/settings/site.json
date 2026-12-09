@@ -1,0 +1,83 @@
+{
+  "businessName": "Meridian Crest Realty",
+  "realtorName": "Clara Vance",
+  "logo": "",
+  "realtorPhoto": "/src/assets/images/realtor_portrait_1796823448711.jpg",
+  "tagline": "Thoughtful Property Advisory Across Sales, Rentals, Leasing & Land",
+  "heroHeadline": "Find Your Dream Property. Make Your Next Investment Count.",
+  "heroIntroduction": "Explore verified residential homes, apartments, commercial spaces, land parcels, and serviced short-let residences with direct, responsive guidance from first enquiry to handover.",
+  "heroImage": "/src/assets/images/hero_luxury_residence_1796823449046.jpg",
+  "aboutHeading": "Personal Attention, Transparent Counsel",
+  "aboutIntroduction": "Meridian Crest Realty is an independent property advisory serving buyers, tenants, landlords, and investors with straightforward guidance and curated real estate opportunities.",
+  "biography": "Clara Vance established Meridian Crest Realty to make property decisions calmer, clearer, and better informed. Rather than rushing clients through crowded listings, every enquiry receives focused attention—covering neighbourhood suitability, verified property details, inspection scheduling, and direct communication with landlords or sellers.",
+  "areasOfOperation": [
+    "Prime Residential Estates",
+    "Urban & Suburban Apartments",
+    "Commercial & Mixed-Use Corridors",
+    "Titled Land & Development Zones"
+  ],
+  "professionalValues": [
+    "Accurate Property Details & Honest Representation",
+    "Prompt WhatsApp & Telephone Communication",
+    "Guided Physical & Virtual Property Inspections",
+    "Careful Support for Buyers, Tenants, Landlords & Investors"
+  ],
+  "telephone": "+44 20 7946 0821",
+  "whatsappNumber": "+442079460821",
+  "email": "enquiries@meridiancrestrealty.example",
+  "officeAddress": "24 Cavendish Crescent, Suite 3B (Viewings by Appointment)",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "tiktok": "https://tiktok.com",
+    "linkedin": "https://linkedin.com",
+    "twitter": "https://x.com"
+  },
+  "services": [
+    {
+      "title": "Property Sales",
+      "description": "End-to-end representation for residential houses, villas, and investment properties—from valuation guidance and private viewings to closing coordination."
+    },
+    {
+      "title": "Property Rentals",
+      "description": "Carefully matched residential homes and apartments for individuals and families, alongside structured tenant screening for landlords."
+    },
+    {
+      "title": "Property Leasing",
+      "description": "Commercial office suites, retail spaces, and long-term corporate lease arrangements tailored to operational needs and lease terms."
+    },
+    {
+      "title": "Land Sales",
+      "description": "Assistance sourcing residential and commercial plots with clear survey details, access verification, and due diligence coordination."
+    },
+    {
+      "title": "Property Marketing",
+      "description": "Dedicated digital presentation, photography coordination, and targeted social media distribution across WhatsApp, Instagram, and Facebook for landlords and sellers."
+    },
+    {
+      "title": "Property Acquisition Assistance",
+      "description": "Bespoke property sourcing for busy buyers, diaspora clients, and investors seeking specific locations, rental yields, or asset profiles."
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "Direct Advisor Access",
+      "description": "Speak directly via WhatsApp or telephone with a dedicated advisor who knows every listed property and coordinates viewings personally."
+    },
+    {
+      "title": "Clear & Honest Presentation",
+      "description": "Every listing displays straightforward pricing, reference numbers, location context, and current availability without misleading claims."
+    },
+    {
+      "title": "Curated Across Asset Classes",
+      "description": "Whether you need a family home, a flexible short-let apartment, commercial space, or titled land, opportunities are organised clearly in one place."
+    },
+    {
+      "title": "Respect for Your Time",
+      "description": "Receive complete property details, inspection availability, and prompt answers upfront before travelling for a physical viewing."
+    }
+  ],
+  "availabilityDisclaimer": "Sample showcase portfolio: replace or update all property records and contact details via the administration portal before launch. Property details, pricing, and availability remain subject to prior sale, rental, lease, or withdrawal without notice.",
+  "seoTitle": "Meridian Crest Realty – Curated Properties & Advisory",
+  "seoDescription": "Explore verified houses for sale, apartments for rent, commercial spaces, land, and short-let residences with direct WhatsApp inspection booking."
+}

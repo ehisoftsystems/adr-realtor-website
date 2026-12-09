@@ -1,0 +1,41 @@
+{
+  "reference": "RE004",
+  "title": "Walnut Terrace Boutique Short-Let Suite",
+  "category": "Short-let",
+  "transactionType": "Short-let",
+  "country": "United Kingdom",
+  "state": "Greater London",
+  "city": "London",
+  "location": "Kensington Park Gardens, London",
+  "price": 240,
+  "currency": "GBP",
+  "pricePeriod": "/ night",
+  "shortDescription": "Fully serviced one-bedroom executive short-let residence with private leafy balcony, walnut panelling, and weekly housekeeping.",
+  "description": "Designed for visiting executives, relocating families, and discerning short-stay guests, this quiet one-bedroom suite offers a calm residential sanctuary minutes from shops and underground links. The apartment comes fully furnished with hotel-grade linens, a private planted balcony, high-speed Wi-Fi, and a dedicated workspace.",
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "toilets": 1,
+  "landSize": "",
+  "buildingSize": "68 sqm",
+  "facilities": [
+    "High-Speed Wi-Fi Included",
+    "Weekly Housekeeping",
+    "24-Hour Gated Entry",
+    "Smart Keyless Access",
+    "All Utilities Included"
+  ],
+  "features": [
+    "Private furnished garden balcony",
+    "Warm walnut timber wall panelling",
+    "Fully equipped kitchen and espresso bar",
+    "Flexible nightly and monthly stay rates"
+  ],
+  "mainImage": "/src/assets/images/property_shortlet_suite_1796823454622.jpg",
+  "galleryImages": [
+    "/src/assets/images/property_shortlet_suite_1796823454622.jpg",
+    "/src/assets/images/property_penthouse_apartment_1796823449701.jpg"
+  ],
+  "status": "Available",
+  "featured": false,
+  "dateListed": "2026-11-28"
+}
