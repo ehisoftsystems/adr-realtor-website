@@ -1,6 +1,7 @@
 {
   "reference": "RE007",
   "title": "Archived Townhouse Listing (Sold Example)",
+  "status": "Sold",
   "category": "Houses for Sale",
   "transactionType": "For Sale",
   "country": "United Kingdom",
@@ -8,7 +9,7 @@
   "city": "Guildford",
   "location": "Castle Street, Guildford",
   "price": 650000,
-  "currency": "GBP",
+  "currency": "NGN",
   "pricePeriod": "",
   "shortDescription": "Archived listing demonstrating that Sold, Rented, Leased, and Unavailable properties remain preserved in the CMS while hidden from public view.",
   "description": "This record demonstrates how closed transactions are archived cleanly rather than deleted.",
@@ -21,7 +22,6 @@
   "features": [],
   "mainImage": "/src/assets/images/property_modern_villa_1796823448700.jpg",
   "galleryImages": [],
-  "status": "Sold",
   "featured": false,
   "dateListed": "2026-10-15"
 }
