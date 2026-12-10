@@ -1,6 +1,7 @@
 {
   "reference": "RE001",
   "title": "Contemporary Four-Bedroom Detached Residence",
+  "status": "Available",
   "category": "Houses for Sale",
   "transactionType": "For Sale",
   "country": "United Kingdom",
@@ -8,7 +9,7 @@
   "city": "Guildford",
   "location": "Merrow Downs Crescent, Guildford",
   "price": 895000,
-  "currency": "GBP",
+  "currency": "NGN",
   "pricePeriod": "",
   "shortDescription": "Stone-clad detached family residence featuring a landscaped lawn, double garage, upper glass terrace, and bright open-plan reception rooms.",
   "description": "Set along a quiet tree-lined avenue in Merrow Downs, this contemporary four-bedroom detached residence balances generous family living spaces with refined architectural finishes. Floor-to-ceiling glazing opens the main reception and dining room onto a stone terrace and manicured private garden, while the upper level offers a principal suite with balcony views and three additional en-suite bedrooms.",
@@ -36,7 +37,6 @@
     "/src/assets/images/hero_luxury_residence_1796823449046.jpg",
     "/src/assets/images/property_penthouse_apartment_1796823449701.jpg"
   ],
-  "status": "Available",
   "featured": true,
   "dateListed": "2026-11-18"
 }
